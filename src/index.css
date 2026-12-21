@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Sora", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* 60% Midnight Dark | 30% Plum Card Surfaces | 10% Sunset Coral & Soft Orchid */
+  --color-bg-midnight: #100D17;
+  --color-bg-surface: #241B2D;
+  --color-coral: #FF8066;
+  --color-orchid: #C084FC;
+  --color-ivory: #FFF1EB;
+  --color-muted: #B2A0B8;
+}
+
+@layer base {
+  html {
+    background-color: #100D17;
+    color: #FFF1EB;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #100D17;
+    color: #FFF1EB;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Animated Gradients */
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes auroraDrift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(28px, -22px, 0) scale(1.06); }
+}
+
+@keyframes auroraDriftAlt {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-24px, 20px, 0) scale(1.08); }
+}
+
+.animate-aurora {
+  animation: auroraDrift 14s ease-in-out infinite;
+}
+
+.animate-aurora-alt {
+  animation: auroraDriftAlt 18s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-aurora,
+  .animate-aurora-alt,
+  .text-metallic-platinum {
+    animation: none !important;
+  }
+}
+
+/* Subtle midnight film grain texture */
+.bg-obsidian-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.038'/%3E%3C/svg%3E");
+}
+
+/* Soft plum-tinted architectural grid */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(255, 241, 235, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 241, 235, 0.028) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* 30% Surface — Warm Plum Glass Card (#241B2D) with crisp luminous rim */
+.glass-card {
+  background: linear-gradient(
+    180deg,
+    rgba(42, 31, 53, 0.82) 0%,
+    rgba(30, 22, 39, 0.90) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 241, 235, 0.085);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 241, 235, 0.08),
+    0 24px 60px -28px rgba(7, 4, 12, 0.94);
+}
+
+.glass-card-hover {
+  transition:
+    border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(255, 128, 102, 0.38);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 241, 235, 0.14),
+    0 28px 70px -24px rgba(7, 4, 12, 0.96),
+    0 0 40px -12px rgba(255, 128, 102, 0.18),
+    0 0 60px -20px rgba(192, 132, 252, 0.14);
+}
+
+/* 10% Primary Accent CTA — Sunset Coral Button with Warm Glow */
+.btn-platinum {
+  background: linear-gradient(125deg, #FF8066 0%, #FF967A 48%, #F472B6 100%);
+  background-size: 200% 200%;
+  border: 1px solid rgba(255, 241, 235, 0.28);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.38),
+    0 12px 32px -10px rgba(255, 128, 102, 0.45);
+  color: #140D1A;
+  transition:
+    transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    background-position 0.45s ease,
+    filter 0.28s ease;
+}
+
+.btn-platinum:hover {
+  background-position: 100% 50%;
+  filter: brightness(1.05);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.5),
+    0 16px 40px -8px rgba(255, 128, 102, 0.62),
+    0 0 28px -6px rgba(192, 132, 252, 0.32);
+}
+
+/* Secondary Outline Button — Midnight Glass with Coral Rim Hover */
+.btn-obsidian {
+  background: rgba(36, 27, 45, 0.65);
+  border: 1px solid rgba(255, 128, 102, 0.28);
+  box-shadow: inset 0 1px 0 0 rgba(255, 241, 235, 0.06);
+  color: #FFF1EB;
+  transition:
+    transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.28s ease,
+    background-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.btn-obsidian:hover {
+  background: rgba(46, 34, 58, 0.9);
+  border-color: rgba(255, 128, 102, 0.65);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 241, 235, 0.12),
+    0 10px 28px -12px rgba(255, 128, 102, 0.32);
+}
+
+/* Animated Sunset Coral → Soft Orchid Gradient Headline & Stat Values */
+.text-metallic-platinum {
+  background: linear-gradient(120deg, #FF8066 0%, #FFAD8F 35%, #C084FC 70%, #FF8066 100%);
+  background-size: 220% 220%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientFlow 7s ease-in-out infinite;
+}
+
+/* Warm Sunset Coral Accent Text */
+.text-champagne {
+  color: #FF8066;
+}
+
+/* Hairline coral-to-orchid section divider */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(192, 132, 252, 0.18) 25%,
+    rgba(255, 128, 102, 0.42) 50%,
+    rgba(192, 132, 252, 0.18) 75%,
+    transparent 100%
+  );
+}
+
+/* Custom midnight scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #100D17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #362845;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF8066;
+}
+
+/* Keep browser-autofilled inputs matching Midnight & Plum theme */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #16111F inset;
+  -webkit-text-fill-color: #FFF1EB;
+  caret-color: #FF8066;
+  transition: background-color 9999s ease-in-out 0s;
+}

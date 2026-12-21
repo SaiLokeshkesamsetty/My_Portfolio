@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070C16"/>
+      <stop offset="50%" stop-color="#0A1120"/>
+      <stop offset="100%" stop-color="#060A12"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111A2E"/>
+      <stop offset="100%" stop-color="#0D1526"/>
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Bar -->
+  <rect width="1280" height="64" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+  <g transform="translate(26, 16)">
+    <rect width="32" height="32" rx="8" fill="#0F2744" stroke="#38BDF8" stroke-width="1.2"/>
+    <path d="M16 8L7 13L16 18L25 13L16 8Z" fill="#38BDF8"/>
+    <path d="M10 15.5V20.5C10 20.5 12.5 23 16 23C19.5 23 22 20.5 22 20.5V15.5" fill="none" stroke="#93C5FD" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="44" y="16" fill="#F8FAFC" font-size="16" font-weight="700">School ERP</text>
+    <text x="44" y="30" fill="#64748B" font-size="11">Integrated Academic &amp; Campus Management</text>
+  </g>
+
+  <!-- Role Selector Pills -->
+  <g transform="translate(460, 18)">
+    <rect width="74" height="28" rx="14" fill="#0C2440" stroke="#38BDF8" stroke-width="1"/>
+    <text x="37" y="18" fill="#38BDF8" font-size="11" font-weight="600" text-anchor="middle">Admin</text>
+    <rect x="82" width="76" height="28" rx="14" fill="#111A2E" stroke="#1E293B"/>
+    <text x="120" y="18" fill="#94A3B8" font-size="11" text-anchor="middle">Teacher</text>
+    <rect x="166" width="76" height="28" rx="14" fill="#111A2E" stroke="#1E293B"/>
+    <text x="204" y="18" fill="#94A3B8" font-size="11" text-anchor="middle">Student</text>
+    <rect x="250" width="72" height="28" rx="14" fill="#111A2E" stroke="#1E293B"/>
+    <text x="286" y="18" fill="#94A3B8" font-size="11" text-anchor="middle">Parent</text>
+  </g>
+
+  <!-- Right Header Controls -->
+  <g transform="translate(1030, 18)">
+    <circle cx="14" cy="14" r="5" fill="#10B981"/>
+    <text x="26" y="18" fill="#34D399" font-size="11" font-weight="600">MYSQL SYNCED</text>
+    <rect x="130" width="88" height="28" rx="7" fill="url(#cyanGlow)"/>
+    <text x="174" y="18" fill="#04101E" font-size="11" font-weight="700" text-anchor="middle">+ Add Record</text>
+  </g>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="64" width="228" height="656" fill="#09101C" stroke="#1E293B" stroke-width="1"/>
+  <text x="22" y="96" fill="#475569" font-size="10" font-weight="700" letter-spacing="1.4">NAVIGATION</text>
+
+  <!-- Active Nav Item -->
+  <rect x="14" y="110" width="200" height="38" rx="8" fill="#102542" stroke="#1D4ED8" stroke-opacity="0.6"/>
+  <rect x="14" y="118" width="3" height="22" rx="1.5" fill="#38BDF8"/>
+  <text x="48" y="134" fill="#F1F5F9" font-size="13" font-weight="600">Dashboard</text>
+  <rect x="28" y="123" width="11" height="11" rx="2" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+
+  <!-- Other Nav Items -->
+  <g fill="#94A3B8" font-size="13">
+    <text x="48" y="176">Students</text>
+    <text x="48" y="216">Teachers</text>
+    <text x="48" y="256">Parents</text>
+    <text x="48" y="296">Classes &amp; Sections</text>
+    <text x="48" y="336">Attendance</text>
+    <text x="48" y="376">Exam Schedule</text>
+    <text x="48" y="416">Marks &amp; Results</text>
+    <text x="48" y="456">Timetable</text>
+    <text x="48" y="496">Announcements</text>
+    <text x="48" y="536">Messages</text>
+  </g>
+  <g stroke="#475569" stroke-width="1.5" fill="none">
+    <circle cx="33" cy="171" r="5"/>
+    <circle cx="33" cy="211" r="5"/>
+    <circle cx="33" cy="251" r="5"/>
+    <rect x="28" y="286" width="10" height="10" rx="2"/>
+    <path d="M28 331L32 335L39 327"/>
+    <rect x="28" y="366" width="10" height="10" rx="2"/>
+    <path d="M28 411L32 415L39 406"/>
+    <rect x="28" y="446" width="10" height="10" rx="2"/>
+    <path d="M28 491H39M28 495H35"/>
+    <rect x="28" y="526" width="10" height="8" rx="1.5"/>
+  </g>
+
+  <!-- Sidebar Footer Badges -->
+  <rect x="16" y="616" width="196" height="80" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <text x="30" y="640" fill="#64748B" font-size="10" font-weight="600" letter-spacing="1">SYSTEM STACK</text>
+  <text x="30" y="660" fill="#CBD5E1" font-size="11">React 19 · Express 5 · MySQL</text>
+  <text x="30" y="678" fill="#38BDF8" font-size="11">JWT Auth · Role-Based Access</text>
+
+  <!-- Main Content Area -->
+  <!-- KPI Row -->
+  <g transform="translate(254, 88)">
+    <!-- KPI 1 -->
+    <rect width="236" height="106" rx="12" fill="url(#cardGrad)" stroke="#1E293B"/>
+    <text x="18" y="28" fill="#64748B" font-size="11" font-weight="600" letter-spacing="0.8">TOTAL STUDENTS</text>
+    <text x="18" y="66" fill="#F8FAFC" font-size="32" font-weight="700">1,284</text>
+    <text x="18" y="88" fill="#34D399" font-size="11" font-weight="600">▲ +4.8% this semester</text>
+    <rect x="186" y="18" width="32" height="32" rx="8" fill="#0C2440" stroke="#1E3A5F"/>
+    <circle cx="202" cy="34" r="6" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+
+    <!-- KPI 2 -->
+    <g transform="translate(254, 0)">
+      <rect width="236" height="106" rx="12" fill="url(#cardGrad)" stroke="#1E293B"/>
+      <text x="18" y="28" fill="#64748B" font-size="11" font-weight="600" letter-spacing="0.8">DAILY ATTENDANCE</text>
+      <text x="18" y="66" fill="#38BDF8" font-size="32" font-weight="700">94.6%</text>
+      <text x="18" y="88" fill="#34D399" font-size="11" font-weight="600">1,215 present · 69 absent</text>
+      <rect x="186" y="18" width="32" height="32" rx="8" fill="#062A24" stroke="#065F46"/>
+      <path d="M196 34L201 39L210 29" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- KPI 3 -->
+    <g transform="translate(508, 0)">
+      <rect width="236" height="106" rx="12" fill="url(#cardGrad)" stroke="#1E293B"/>
+      <text x="18" y="28" fill="#64748B" font-size="11" font-weight="600" letter-spacing="0.8">ACTIVE FACULTY</text>
+      <text x="18" y="66" fill="#F8FAFC" font-size="32" font-weight="700">86</text>
+      <text x="18" y="88" fill="#94A3B8" font-size="11">Across 34 classes &amp; labs</text>
+      <rect x="186" y="18" width="32" height="32" rx="8" fill="#172554" stroke="#1E40AF"/>
+      <rect x="196" y="28" width="12" height="12" rx="2" fill="none" stroke="#60A5FA" stroke-width="1.8"/>
+    </g>
+
+    <!-- KPI 4 -->
+    <g transform="translate(762, 0)">
+      <rect width="236" height="106" rx="12" fill="url(#cardGrad)" stroke="#1E293B"/>
+      <text x="18" y="28" fill="#64748B" font-size="11" font-weight="600" letter-spacing="0.8">UPCOMING EXAMS</text>
+      <text x="18" y="66" fill="#F59E0B" font-size="32" font-weight="700">12</text>
+      <text x="18" y="88" fill="#CBD5E1" font-size="11">Next: Mathematics · May 14</text>
+      <rect x="186" y="18" width="32" height="32" rx="8" fill="#2A1C08" stroke="#92400E"/>
+      <rect x="196" y="28" width="12" height="12" rx="2" fill="none" stroke="#F59E0B" stroke-width="1.8"/>
+    </g>
+  </g>
+
+  <!-- Middle Charts Row -->
+  <g transform="translate(254, 214)">
+    <!-- Left Line Chart: Attendance Trend -->
+    <rect width="612" height="252" rx="12" fill="url(#cardGrad)" stroke="#1E293B"/>
+    <text x="22" y="32" fill="#F8FAFC" font-size="15" font-weight="600">Weekly Attendance Overview</text>
+    <text x="22" y="50" fill="#64748B" font-size="11">Live daily roll-call aggregated across grades 1–12</text>
+    <rect x="506" y="20" width="84" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="548" y="36" fill="#38BDF8" font-size="11" font-weight="600" text-anchor="middle">This Week</text>
+
+    <!-- Horizontal Grid Lines -->
+    <g stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4">
+      <line x1="56" y1="86" x2="584" y2="86"/>
+      <line x1="56" y1="126" x2="584" y2="126"/>
+      <line x1="56" y1="166" x2="584" y2="166"/>
+      <line x1="56" y1="206" x2="584" y2="206"/>
+    </g>
+    <g fill="#475569" font-size="10" text-anchor="end">
+      <text x="48" y="90">100%</text>
+      <text x="48" y="130">95%</text>
+      <text x="48" y="170">90%</text>
+      <text x="48" y="210">85%</text>
+    </g>
+
+    <!-- Area & Line -->
+    <path d="M74 134 L158 118 L242 142 L326 104 L410 112 L494 98 L570 110 L570 212 L74 212 Z" fill="url(#areaGrad)"/>
+    <path d="M74 134 L158 118 L242 142 L326 104 L410 112 L494 98 L570 110" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#0A1120" stroke="#38BDF8" stroke-width="2.5">
+      <circle cx="74" cy="134" r="4.5"/>
+      <circle cx="158" cy="118" r="4.5"/>
+      <circle cx="242" cy="142" r="4.5"/>
+      <circle cx="326" cy="104" r="5"/>
+      <circle cx="410" cy="112" r="4.5"/>
+      <circle cx="494" cy="98" r="5"/>
+      <circle cx="570" cy="110" r="4.5"/>
+    </g>
+    <g fill="#64748B" font-size="11" text-anchor="middle">
+      <text x="74" y="232">Mon</text>
+      <text x="158" y="232">Tue</text>
+      <text x="242" y="232">Wed</text>
+      <text x="326" y="232">Thu</text>
+      <text x="410" y="232">Fri</text>
+      <text x="494" y="232">Sat</text>
+      <text x="570" y="232">Avg</text>
+    </g>
+
+    <!-- Right Bar Chart: Class Performance -->
+    <g transform="translate(632, 0)">
+      <rect width="366" height="252" rx="12" fill="url(#cardGrad)" stroke="#1E293B"/>
+      <text x="22" y="32" fill="#F8FAFC" font-size="15" font-weight="600">Class Strength &amp; Results</text>
+      <text x="22" y="50" fill="#64748B" font-size="11">Average exam score distribution by section</text>
+
+      <g transform="translate(26, 78)">
+        <rect x="10" y="54" width="32" height="86" rx="5" fill="url(#barBlue)"/>
+        <rect x="64" y="32" width="32" height="108" rx="5" fill="url(#barEmerald)"/>
+        <rect x="118" y="46" width="32" height="94" rx="5" fill="url(#barBlue)"/>
+        <rect x="172" y="20" width="32" height="120" rx="5" fill="url(#barEmerald)"/>
+        <rect x="226" y="40" width="32" height="100" rx="5" fill="url(#barBlue)"/>
+        <rect x="280" y="28" width="32" height="112" rx="5" fill="url(#barEmerald)"/>
+
+        <g fill="#CBD5E1" font-size="10" font-weight="600" text-anchor="middle">
+          <text x="26" y="46">82%</text>
+          <text x="80" y="24">91%</text>
+          <text x="134" y="38">85%</text>
+          <text x="188" y="12">94%</text>
+          <text x="242" y="32">87%</text>
+          <text x="296" y="20">92%</text>
+        </g>
+        <g fill="#64748B" font-size="10" text-anchor="middle">
+          <text x="26" y="158">8-A</text>
+          <text x="80" y="158">9-A</text>
+          <text x="134" y="158">9-B</text>
+          <text x="188" y="158">10-A</text>
+          <text x="242" y="158">11-S</text>
+          <text x="296" y="158">12-S</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom Row: Timetable & Announcements -->
+  <g transform="translate(254, 486)">
+    <!-- Timetable Table -->
+    <rect width="612" height="208" rx="12" fill="url(#cardGrad)" stroke="#1E293B"/>
+    <text x="22" y="30" fill="#F8FAFC" font-size="14" font-weight="600">Today's Exam &amp; Class Timetable</text>
+    <text x="536" y="30" fill="#38BDF8" font-size="11" font-weight="600">View Full →</text>
+
+    <!-- Table Header -->
+    <rect x="16" y="44" width="580" height="28" rx="6" fill="#0A1220"/>
+    <g fill="#64748B" font-size="10" font-weight="700" letter-spacing="0.8">
+      <text x="30" y="62">TIME</text>
+      <text x="128" y="62">CLASS</text>
+      <text x="226" y="62">SUBJECT</text>
+      <text x="372" y="62">FACULTY</text>
+      <text x="514" y="62">STATUS</text>
+    </g>
+
+    <!-- Rows -->
+    <g font-size="12">
+      <line x1="20" y1="108" x2="592" y2="108" stroke="#1E293B" stroke-width="1"/>
+      <text x="30" y="96" fill="#94A3B8">09:00 AM</text>
+      <text x="128" y="96" fill="#F1F5F9" font-weight="600">Grade 10-A</text>
+      <text x="226" y="96" fill="#CBD5E1">Mathematics</text>
+      <text x="372" y="96" fill="#94A3B8">Dr. A. Sharma</text>
+      <rect x="506" y="81" width="76" height="20" rx="10" fill="#062A24" stroke="#059669"/>
+      <text x="544" y="95" fill="#34D399" font-size="10" font-weight="700" text-anchor="middle">ONGOING</text>
+
+      <line x1="20" y1="146" x2="592" y2="146" stroke="#1E293B" stroke-width="1"/>
+      <text x="30" y="132" fill="#94A3B8">11:15 AM</text>
+      <text x="128" y="132" fill="#F1F5F9" font-weight="600">Grade 12-S</text>
+      <text x="226" y="132" fill="#CBD5E1">Computer Science</text>
+      <text x="372" y="132" fill="#94A3B8">Prof. K. Rao</text>
+      <rect x="506" y="117" width="76" height="20" rx="10" fill="#0C2440" stroke="#2563EB"/>
+      <text x="544" y="131" fill="#60A5FA" font-size="10" font-weight="700" text-anchor="middle">SCHEDULED</text>
+
+      <text x="30" y="170" fill="#94A3B8">02:00 PM</text>
+      <text x="128" y="170" fill="#F1F5F9" font-weight="600">Grade 9-B</text>
+      <text x="226" y="170" fill="#CBD5E1">Physics Lab</text>
+      <text x="372" y="170" fill="#94A3B8">Ms. P. Nair</text>
+      <rect x="506" y="155" width="76" height="20" rx="10" fill="#2A1C08" stroke="#D97706"/>
+      <text x="544" y="169" fill="#FBBF24" font-size="10" font-weight="700" text-anchor="middle">UPCOMING</text>
+    </g>
+
+    <!-- Announcements Card -->
+    <g transform="translate(632, 0)">
+      <rect width="366" height="208" rx="12" fill="url(#cardGrad)" stroke="#1E293B"/>
+      <text x="22" y="30" fill="#F8FAFC" font-size="14" font-weight="600">Recent Announcements</text>
+
+      <rect x="18" y="46" width="330" height="44" rx="8" fill="#0B1323" stroke="#1E293B"/>
+      <circle cx="34" cy="68" r="4" fill="#38BDF8"/>
+      <text x="48" y="64" fill="#F1F5F9" font-size="12" font-weight="600">Mid-Term Results Published</text>
+      <text x="48" y="80" fill="#64748B" font-size="10">Parent &amp; student portals updated · 2h ago</text>
+
+      <rect x="18" y="98" width="330" height="44" rx="8" fill="#0B1323" stroke="#1E293B"/>
+      <circle cx="34" cy="120" r="4" fill="#34D399"/>
+      <text x="48" y="116" fill="#F1F5F9" font-size="12" font-weight="600">Parent-Teacher Meet Scheduled</text>
+      <text x="48" y="132" fill="#64748B" font-size="10">Grades 8–12 · Saturday 10:00 AM</text>
+
+      <rect x="18" y="150" width="330" height="44" rx="8" fill="#0B1323" stroke="#1E293B"/>
+      <circle cx="34" cy="172" r="4" fill="#F59E0B"/>
+      <text x="48" y="168" fill="#F1F5F9" font-size="12" font-weight="600">Timetable Sync Notice</text>
+      <text x="48" y="184" fill="#64748B" font-size="10">Updated lab slots for Term II · 1d ago</text>
+    </g>
+  </g>
+</svg>
